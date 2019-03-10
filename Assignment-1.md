@@ -25,6 +25,8 @@
 
 https://youtu.be/c50_2Fga7dw
 
+**_the xml file on the video is wrong, the real xml file is on the repository_**
+
 
 # REFERENCE
 
